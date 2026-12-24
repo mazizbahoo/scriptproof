@@ -1,0 +1,744 @@
+{
+ "fresh": {
+  "all": {
+   "files": 4200,
+   "right": 3926,
+   "false alarm": 0,
+   "false warning": 0,
+   "missed": 47,
+   "unchecked": 227
+  },
+  "with_text": {
+   "files": 4200,
+   "right": 4146,
+   "false alarm": 10,
+   "false warning": 0,
+   "missed": 44,
+   "unchecked": 0
+  },
+  "by_way": {
+   "fpdf2-default": {
+    "files": 420,
+    "right": 386,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 8,
+    "unchecked": 26
+   },
+   "fpdf2-letters": {
+    "files": 420,
+    "right": 386,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 8,
+    "unchecked": 26
+   },
+   "fpdf2-shaped": {
+    "files": 420,
+    "right": 399,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 2,
+    "unchecked": 19
+   },
+   "reportlab-default": {
+    "files": 420,
+    "right": 387,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 7,
+    "unchecked": 26
+   },
+   "reportlab-shaped": {
+    "files": 420,
+    "right": 395,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 6,
+    "unchecked": 19
+   },
+   "matplotlib-raw": {
+    "files": 420,
+    "right": 396,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 5,
+    "unchecked": 19
+   },
+   "cairo-plain": {
+    "files": 420,
+    "right": 378,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 7,
+    "unchecked": 35
+   },
+   "weasyprint": {
+    "files": 420,
+    "right": 400,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 1,
+    "unchecked": 19
+   },
+   "chromium": {
+    "files": 420,
+    "right": 398,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 3,
+    "unchecked": 19
+   },
+   "libreoffice": {
+    "files": 420,
+    "right": 401,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 19
+   }
+  },
+  "by_script": {
+   "Arabic": {
+    "files": 200,
+    "right": 197,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 3,
+    "unchecked": 0
+   },
+   "Bengali": {
+    "files": 200,
+    "right": 196,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 4
+   },
+   "Chinese": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Devanagari": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Gujarati": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Gurmukhi": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Hebrew": {
+    "files": 200,
+    "right": 19,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 1,
+    "unchecked": 180
+   },
+   "Japanese": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Kannada": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Khmer": {
+    "files": 200,
+    "right": 169,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 9,
+    "unchecked": 22
+   },
+   "Korean": {
+    "files": 200,
+    "right": 197,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 3,
+    "unchecked": 0
+   },
+   "Lao": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Latin": {
+    "files": 200,
+    "right": 198,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 2,
+    "unchecked": 0
+   },
+   "Malayalam": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Myanmar": {
+    "files": 200,
+    "right": 181,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 15,
+    "unchecked": 4
+   },
+   "Nastaliq": {
+    "files": 200,
+    "right": 186,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 5,
+    "unchecked": 9
+   },
+   "Persian": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Sinhala": {
+    "files": 200,
+    "right": 196,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 4
+   },
+   "Tamil": {
+    "files": 200,
+    "right": 195,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 1,
+    "unchecked": 4
+   },
+   "Telugu": {
+    "files": 200,
+    "right": 200,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 0,
+    "unchecked": 0
+   },
+   "Thai": {
+    "files": 200,
+    "right": 192,
+    "false alarm": 0,
+    "false warning": 0,
+    "missed": 8,
+    "unchecked": 0
+   }
+  },
+  "not_right": [
+   {
+    "way": "matplotlib-raw",
+    "script": "Arabic",
+    "text": "الإسبانية المكسيكية",
+    "file": "matplotlib-raw_Arabic_cldr10.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.4295,
+    "outcome": "missed"
+   },
+   {
+    "way": "matplotlib-raw",
+    "script": "Arabic",
+    "text": "جنوب أوروبا",
+    "file": "matplotlib-raw_Arabic_cldr13.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.3628,
+    "outcome": "missed"
+   },
+   {
+    "way": "matplotlib-raw",
+    "script": "Arabic",
+    "text": "الصينية المبسطة",
+    "file": "matplotlib-raw_Arabic_cldr18.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.3198,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Hebrew",
+    "text": "האיים המלדיביים",
+    "file": "reportlab-shaped_Hebrew_cldr14.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.5011,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Khmer",
+    "text": "អ៊ីបាន",
+    "file": "reportlab-shaped_Khmer_cldr00.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0216,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Khmer",
+    "text": "ក្រេអូល លូអ៊ីស៊ីអាណា",
+    "file": "reportlab-shaped_Khmer_cldr04.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0365,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Khmer",
+    "text": "ជីប៊ូទី",
+    "file": "fpdf2-default_Khmer_cldr08.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.1086,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Khmer",
+    "text": "ជីប៊ូទី",
+    "file": "fpdf2-letters_Khmer_cldr08.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.1096,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Khmer",
+    "text": "ជីប៊ូទី",
+    "file": "reportlab-default_Khmer_cldr08.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0773,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Khmer",
+    "text": "ជីប៊ូទី",
+    "file": "cairo-plain_Khmer_cldr08.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0773,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Khmer",
+    "text": "អេស្តូនី",
+    "file": "reportlab-shaped_Khmer_cldr11.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.1452,
+    "outcome": "missed"
+   },
+   {
+    "way": "matplotlib-raw",
+    "script": "Khmer",
+    "text": "កុងហ្គោ- គីនស្ហាសា",
+    "file": "matplotlib-raw_Khmer_cldr14.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0408,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Khmer",
+    "text": "កៀហ្ស៊ីស៊ីស្ថាន",
+    "file": "reportlab-shaped_Khmer_cldr16.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0277,
+    "outcome": "missed"
+   },
+   {
+    "way": "matplotlib-raw",
+    "script": "Korean",
+    "text": "사우스조지아 사우스샌드위치 제도",
+    "file": "matplotlib-raw_Korean_cldr18.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0486,
+    "outcome": "missed"
+   },
+   {
+    "way": "weasyprint",
+    "script": "Korean",
+    "text": "사우스조지아 사우스샌드위치 제도",
+    "file": "weasyprint_Korean_cldr18.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.5736,
+    "outcome": "missed"
+   },
+   {
+    "way": "chromium",
+    "script": "Korean",
+    "text": "사우스조지아 사우스샌드위치 제도",
+    "file": "chromium_Korean_cldr18.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.3549,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Latin",
+    "text": "Church Slavic",
+    "file": "fpdf2-default_Latin_cldr11.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0081,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Latin",
+    "text": "Church Slavic",
+    "file": "fpdf2-letters_Latin_cldr11.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0133,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Myanmar",
+    "text": "အိုဆဲတစ်ခ်",
+    "file": "fpdf2-default_Myanmar_cldr03.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0388,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Myanmar",
+    "text": "အိုဆဲတစ်ခ်",
+    "file": "fpdf2-letters_Myanmar_cldr03.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0474,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Myanmar",
+    "text": "အိုဆဲတစ်ခ်",
+    "file": "reportlab-default_Myanmar_cldr03.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0418,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Myanmar",
+    "text": "အိုဆဲတစ်ခ်",
+    "file": "cairo-plain_Myanmar_cldr03.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0418,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Myanmar",
+    "text": "ကွန်းယာမာ",
+    "file": "fpdf2-default_Myanmar_cldr04.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0097,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Myanmar",
+    "text": "ကွန်းယာမာ",
+    "file": "reportlab-default_Myanmar_cldr04.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0089,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Myanmar",
+    "text": "ကွန်းယာမာ",
+    "file": "cairo-plain_Myanmar_cldr04.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0089,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Myanmar",
+    "text": "ဂမ်ဘီရာ",
+    "file": "fpdf2-default_Myanmar_cldr06.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0129,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Myanmar",
+    "text": "ဂမ်ဘီရာ",
+    "file": "fpdf2-letters_Myanmar_cldr06.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0183,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Myanmar",
+    "text": "ဂမ်ဘီရာ",
+    "file": "reportlab-default_Myanmar_cldr06.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.015,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Myanmar",
+    "text": "ဂမ်ဘီရာ",
+    "file": "cairo-plain_Myanmar_cldr06.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.015,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Myanmar",
+    "text": "နာ့ဂျဒီ အာရဗစ်",
+    "file": "fpdf2-default_Myanmar_cldr19.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0104,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Myanmar",
+    "text": "နာ့ဂျဒီ အာရဗစ်",
+    "file": "fpdf2-letters_Myanmar_cldr19.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0107,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Myanmar",
+    "text": "နာ့ဂျဒီ အာရဗစ်",
+    "file": "reportlab-default_Myanmar_cldr19.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0105,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Myanmar",
+    "text": "နာ့ဂျဒီ အာရဗစ်",
+    "file": "cairo-plain_Myanmar_cldr19.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0105,
+    "outcome": "missed"
+   },
+   {
+    "way": "chromium",
+    "script": "Nastaliq",
+    "text": "کويرا شيني",
+    "file": "chromium_Nastaliq_cldr03.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.1504,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-shaped",
+    "script": "Nastaliq",
+    "text": "اینُکٹیٹٹ",
+    "file": "fpdf2-shaped_Nastaliq_cldr08.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.5871,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-shaped",
+    "script": "Nastaliq",
+    "text": "برازیلی پرتگالی",
+    "file": "reportlab-shaped_Nastaliq_cldr09.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.1669,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-shaped",
+    "script": "Nastaliq",
+    "text": "گُارانی",
+    "file": "fpdf2-shaped_Nastaliq_cldr16.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.3497,
+    "outcome": "missed"
+   },
+   {
+    "way": "chromium",
+    "script": "Nastaliq",
+    "text": "کوئی لسانی مواد نہیں",
+    "file": "chromium_Nastaliq_cldr19.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 1.0603,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Tamil",
+    "text": "பாஸா",
+    "file": "fpdf2-letters_Tamil_cldr12.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0203,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Thai",
+    "text": "อังกฤษ - สหรัฐอเมริกา",
+    "file": "fpdf2-default_Thai_cldr02.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0086,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Thai",
+    "text": "อังกฤษ - สหรัฐอเมริกา",
+    "file": "reportlab-default_Thai_cldr02.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0095,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Thai",
+    "text": "อังกฤษ - สหรัฐอเมริกา",
+    "file": "cairo-plain_Thai_cldr02.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0095,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-default",
+    "script": "Thai",
+    "text": "อินเกรียน",
+    "file": "fpdf2-default_Thai_cldr05.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0124,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Thai",
+    "text": "อินเกรียน",
+    "file": "fpdf2-letters_Thai_cldr05.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0106,
+    "outcome": "missed"
+   },
+   {
+    "way": "reportlab-default",
+    "script": "Thai",
+    "text": "อินเกรียน",
+    "file": "reportlab-default_Thai_cldr05.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0125,
+    "outcome": "missed"
+   },
+   {
+    "way": "cairo-plain",
+    "script": "Thai",
+    "text": "อินเกรียน",
+    "file": "cairo-plain_Thai_cldr05.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0125,
+    "outcome": "missed"
+   },
+   {
+    "way": "fpdf2-letters",
+    "script": "Thai",
+    "text": "เยอรมันสวิส",
+    "file": "fpdf2-letters_Thai_cldr17.pdf",
+    "verdict": "ok",
+    "codes": [],
+    "off": 0.0095,
+    "outcome": "missed"
+   }
+  ]
+ }
+}

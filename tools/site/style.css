@@ -1,0 +1,112 @@
+/* A printer's proof: pale non-photo blue, white sheets, crop marks, one line for the letters to stand on. */
+@font-face { font-family: Anek; src: url(fonts/anek-latin.woff2) format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap }
+:root {
+  color-scheme: light dark;
+  --page: #cfe7f1; --sheet: #fff; --ink: #0e2430; --soft: #35525f; --line: #6fbcd8; --rule: #a5cfdf;
+  --bad: #b3261e; --good: #08634a; --code: #e6f3f8;
+  --turn: 0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0b2230; --sheet: #123243; --ink: #e2f1f8; --soft: #a5c5d3; --line: #3f8dab; --rule: #274d60;
+    --bad: #ff9d90; --good: #7fdcb6; --code: #0f2b3b; --turn: 1;
+  }
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.125rem/1.55 Anek, "Segoe UI", sans-serif }
+a { color: inherit; text-decoration-color: var(--line); text-decoration-thickness: 2px; text-underline-offset: 3px }
+a:hover { text-decoration-color: currentColor }
+:focus-visible { outline: 3px solid var(--bad); outline-offset: 3px }
+code, pre { font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; font-size: .92em }
+p code, figcaption code, th code { background: var(--code); padding: .1em .3em; border-radius: 3px }
+pre { margin: 0 0 1rem; padding: 1rem 1.25rem; background: var(--sheet); overflow-x: auto; line-height: 1.6 }
+
+.top, main, footer { width: min(76rem, 100% - 3rem); margin-inline: auto }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.25rem }
+.name { display: flex; gap: .55rem; align-items: center; font-weight: 700; font-stretch: 90%; font-size: 1.3rem; text-decoration: none }
+nav { display: flex; gap: 1.4rem; white-space: nowrap }
+
+h1 { margin: 2rem 0 .75rem; font-size: clamp(2.3rem, 6.4vw, 5rem); line-height: 1.02; font-weight: 750; font-stretch: 82%; letter-spacing: -.012em; max-width: 17ch; text-wrap: balance }
+h2 { margin: 0 0 .75rem; font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.1; font-weight: 700; font-stretch: 85%; text-wrap: balance }
+.lead { font-size: clamp(1.3rem, 2.4vw, 1.75rem); margin: 0 0 2.75rem }
+section { margin-bottom: clamp(4rem, 9vw, 7rem) }
+section > p, .plain { max-width: 40rem }
+p { margin: 0 0 1rem }
+
+/* The proof sheet. --rise is how far the line of text is below the top of the pictures. */
+.sheet { position: relative; display: grid; grid-template-columns: 1fr 1fr; background: var(--sheet); margin: 0 18px }
+.sheet::before { /* crop marks */
+  content: ""; position: absolute; inset: -18px; pointer-events: none;
+  --m: linear-gradient(var(--soft), var(--soft)) no-repeat;
+  background:
+    var(--m) 0 18px / 12px 1px, var(--m) 18px 0 / 1px 12px, var(--m) 100% 18px / 12px 1px, var(--m) calc(100% - 18px) 0 / 1px 12px,
+    var(--m) 0 calc(100% - 18px) / 12px 1px, var(--m) 18px 100% / 1px 12px, var(--m) 100% calc(100% - 18px) / 12px 1px, var(--m) calc(100% - 18px) 100% / 1px 12px;
+}
+figure { margin: 0; min-width: 0 }
+.word { position: relative; display: grid; place-items: center; container-type: inline-size }
+.word img { display: block; filter: invert(var(--turn)) }
+.sheet .word { height: clamp(11rem, 27vw, 21rem) }
+.sheet .word img { height: calc(var(--tall) * var(--size)); width: auto; position: relative }
+.sheet { --size: min(clamp(6rem, 14.5vw, 11.5rem), 88cqw / var(--wide)) }
+.sheet .word::after { /* the line the letters stand on */
+  content: ""; position: absolute; inset-inline: 0; height: 1px; background: var(--line);
+  top: calc(50% + (var(--rise) - .5) * var(--tall) * var(--size)) }
+.sheet figcaption { padding: 0 1.75rem 1.5rem; min-height: 6.4rem }
+figcaption strong { display: block; font-size: 1.25rem; font-weight: 700; font-stretch: 90% }
+.broken strong { color: var(--bad) } .right strong { color: var(--good) }
+.blank::before { content: "nothing"; color: var(--soft); position: absolute; font-size: 1.4rem }
+
+.picker { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2.5rem 0 1.75rem }
+.picker[hidden] { display: none }
+.picker button { font: inherit; color: inherit; background: none; border: 1.5px solid var(--line); border-radius: 2px; padding: .3rem .8rem; cursor: pointer; display: flex; align-items: center; gap: .55rem; min-height: 3rem }
+.picker button:hover { background: var(--sheet) }
+.picker button[aria-pressed=true] { background: var(--ink); color: var(--page); border-color: var(--ink) }
+.picker bdi { font-size: 1.25rem }
+.picker .w-nastaliq { line-height: 2 }
+.test b { color: var(--good); margin-inline-start: 1.5ch } .test b.fails { color: var(--bad) }
+.test { line-height: 2.2 }
+
+.try .output { max-width: 62rem; white-space: pre-wrap }
+.output .bad { color: var(--bad); font-weight: 700 } .output .fix { color: var(--good) }
+
+.matrix { overflow-x: auto; margin-inline: -.25rem }
+.matrix + p { margin-top: 1.25rem }
+table { border-collapse: separate; border-spacing: 4px; width: 100% }
+thead th { text-align: start; vertical-align: bottom; font-weight: 700; line-height: 1.25; padding: .4rem .75rem }
+th small { display: block; font-weight: 400; font-size: .95rem; color: var(--soft) }
+tbody th { text-align: start; font-weight: 700; padding: .4rem .75rem .4rem .25rem; line-height: 1.25; min-width: 9.5rem; position: sticky; left: 0; background: var(--page); z-index: 1 }
+tbody td { background: var(--sheet); padding: .7rem .75rem .5rem; text-align: center; vertical-align: bottom; min-width: 9rem }
+td img { display: block; margin: 0 auto .35rem; filter: invert(var(--turn)); height: calc(var(--tall) * 2.6rem); width: auto }
+td.ok { color: var(--good) } td.broken { color: var(--bad); font-weight: 700 }
+
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 4px; margin: 1.5rem 0; max-width: 56rem }
+.pair figure { background: var(--sheet); padding: 1.5rem }
+.pair .word { height: 11rem } .pair img { height: calc(var(--tall) * 5.5rem) }
+
+.cards { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem }
+.cards a { display: block; text-decoration: none }
+.cards img { display: block; width: 100%; height: auto; margin-bottom: .35rem }
+.cards a:hover span { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 2px }
+
+.plain { padding-inline-start: 1.1rem; margin: 0 } .plain li { margin-bottom: .6rem }
+footer { border-top: 1px solid var(--rule); padding-block: 1.5rem 3rem; color: var(--soft) } footer p { margin: 0 0 .3rem }
+
+@media (max-width: 44rem) {
+  .top, main, footer { width: calc(100% - 2rem) }
+  nav { gap: 1rem }
+  .sheet { grid-template-columns: 1fr; margin-inline: 12px }
+  .sheet::before { inset: -18px -12px;
+    background:
+      var(--m) 0 18px / 8px 1px, var(--m) 12px 0 / 1px 12px, var(--m) 100% 18px / 8px 1px, var(--m) calc(100% - 12px) 0 / 1px 12px,
+      var(--m) 0 calc(100% - 18px) / 8px 1px, var(--m) 12px 100% / 1px 12px, var(--m) 100% calc(100% - 18px) / 8px 1px, var(--m) calc(100% - 12px) 100% / 1px 12px }
+  .sheet { --size: min(clamp(5.5rem, 25vw, 8rem), 88cqw / var(--wide)) }
+  .sheet .word { height: 12.5rem }
+  .sheet figcaption { padding: 0 1.1rem 1.25rem; min-height: 0 }
+  .sheet .right { border-top: 4px solid var(--page) }
+  tbody th { min-width: 7.5rem }
+  .cards { grid-template-columns: 1fr 1fr; gap: 1rem .75rem }
+  .test { white-space: pre-wrap; overflow-wrap: anywhere }
+  .test b { display: block; margin: 0 }
+}

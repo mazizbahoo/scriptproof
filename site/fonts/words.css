@@ -1,0 +1,18 @@
+@font-face { font-family: 'Devanagari word'; src: url(devanagari.woff2) format('woff2') }
+.w-devanagari { font-family: 'Devanagari word', sans-serif }
+@font-face { font-family: 'Nastaliq word'; src: url(nastaliq.woff2) format('woff2') }
+.w-nastaliq { font-family: 'Nastaliq word', sans-serif }
+@font-face { font-family: 'Arabic word'; src: url(arabic.woff2) format('woff2') }
+.w-arabic { font-family: 'Arabic word', sans-serif }
+@font-face { font-family: 'Bengali word'; src: url(bengali.woff2) format('woff2') }
+.w-bengali { font-family: 'Bengali word', sans-serif }
+@font-face { font-family: 'Tamil word'; src: url(tamil.woff2) format('woff2') }
+.w-tamil { font-family: 'Tamil word', sans-serif }
+@font-face { font-family: 'Khmer word'; src: url(khmer.woff2) format('woff2') }
+.w-khmer { font-family: 'Khmer word', sans-serif }
+@font-face { font-family: 'Myanmar word'; src: url(myanmar.woff2) format('woff2') }
+.w-myanmar { font-family: 'Myanmar word', sans-serif }
+@font-face { font-family: 'Thai word'; src: url(thai.woff2) format('woff2') }
+.w-thai { font-family: 'Thai word', sans-serif }
+@font-face { font-family: 'Hebrew word'; src: url(hebrew.woff2) format('woff2') }
+.w-hebrew { font-family: 'Hebrew word', sans-serif }

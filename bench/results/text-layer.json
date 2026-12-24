@@ -1,0 +1,16 @@
+{
+ "broken": {
+  "files": 92,
+  "reads_back": {
+   "pdfminer.six": 76,
+   "PDFium": 64
+  }
+ },
+ "correct": {
+  "files": 106,
+  "reads_back": {
+   "pdfminer.six": 22,
+   "PDFium": 38
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "computer": "2 cores, Linux x86_64, Python 3.13.18",
+ "files": [
+  {
+   "library": "fpdf2",
+   "name": "500 pages, English with every tenth page in Hindi",
+   "pages": 500,
+   "letters": 1184242,
+   "seconds": 1.7,
+   "verdict": "ok",
+   "findings": 0
+  },
+  {
+   "library": "fpdf2 with shaping",
+   "name": "500 pages, English with every tenth page in Hindi",
+   "pages": 500,
+   "letters": 1184242,
+   "seconds": 10.6,
+   "verdict": "ok",
+   "findings": 0
+  },
+  {
+   "library": "ReportLab",
+   "name": "500 pages, English with every tenth page in Hindi",
+   "pages": 500,
+   "letters": 1181442,
+   "seconds": 1.0,
+   "verdict": "ok",
+   "findings": 0
+  },
+  {
+   "library": "Chrome",
+   "name": "500 pages, English with every tenth page in Hindi",
+   "pages": 500,
+   "letters": 1185092,
+   "seconds": 8.5,
+   "verdict": "ok",
+   "findings": 0
+  },
+  {
+   "library": "fpdf2",
+   "name": "100 pages, all in Hindi",
+   "pages": 100,
+   "letters": 59192,
+   "seconds": 1.7,
+   "verdict": "ok",
+   "findings": 0
+  }
+ ]
+}

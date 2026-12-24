@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Anek; src: url({{font}}) format("woff2"); font-weight: 100 800; font-stretch: 75% 125% }
+  * { box-sizing: border-box; margin: 0 }
+  body { width: 1200px; height: 630px; background: #cfe7f1; color: #0e2430; font: 400 27px/1.3 Anek; padding: 44px 56px; display: flex; flex-direction: column }
+  h1 { font-size: 54px; line-height: 1.05; font-weight: 750; font-stretch: 82%; margin-bottom: 30px }
+  .sheet { flex: 1; display: grid; grid-template-columns: 1fr 1fr; background: #fff; position: relative }
+  .one { grid-template-columns: 1fr }
+  .word { display: grid; place-items: center; position: relative; height: 262px }
+  .word img { height: calc(var(--tall) * var(--size)) }
+  .word::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: #6fbcd8; top: calc(50% + (var(--rise) - .5) * var(--tall) * var(--size)) }
+  .blank::before { content: "nothing"; color: #35525f; position: absolute; font-size: 34px }
+  p { padding: 0 34px } b { font-size: 31px; font-weight: 700; font-stretch: 90% }
+  .bad b { color: #b3261e } .good b { color: #08634a }
+  code { font: 22px ui-monospace, "DejaVu Sans Mono", monospace }
+  footer { margin-top: 22px; display: flex; justify-content: space-between }
+</style>
+<h1>{{title}}</h1>
+<div class="sheet {{one}}" style="{{style}}">{{figures}}</div>
+<footer><span>ScriptProof looks at what was drawn.</span><span>github.com/mazizbahoo/scriptproof</span></footer>
+</html>

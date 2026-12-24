@@ -1,0 +1,11 @@
+{
+  "name": "scriptproof",
+  "version": "0.1.0",
+  "description": "Working recipes for PDFs and charts in Hindi, Tamil, Thai, Arabic, Urdu and other scripts, and a check of every PDF the agent makes. Needs the scriptproof command.",
+  "author": { "name": "Muhammad Aziz Bahoo" },
+  "homepage": "https://github.com/mazizbahoo/scriptproof",
+  "repository": "https://github.com/mazizbahoo/scriptproof",
+  "license": "MIT",
+  "keywords": ["pdf", "fonts", "i18n", "text shaping", "hindi", "arabic", "urdu", "thai"],
+  "skills": "./skill/"
+}

@@ -1,0 +1,17 @@
+{
+  "description": "Checks the PDFs a command has just written and reports text that is drawn wrongly. Does nothing when scriptproof is not installed.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v scriptproof >/dev/null 2>&1; then scriptproof hook; fi",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

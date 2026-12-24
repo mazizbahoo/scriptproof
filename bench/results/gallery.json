@@ -1,0 +1,269 @@
+{
+ "versions": {
+  "fpdf2": "2.9.0",
+  "reportlab": "5.2.0",
+  "matplotlib": "3.11.2"
+ },
+ "scripts": [
+  {
+   "script": "Devanagari",
+   "language": "Hindi",
+   "meaning": "Hindi",
+   "text": "हिन्दी",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Bengali",
+   "language": "Bangla",
+   "meaning": "December",
+   "text": "ডিসেম্বর",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Tamil",
+   "language": "Tamil",
+   "meaning": "Tamil",
+   "text": "தமிழ்",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Telugu",
+   "language": "Telugu",
+   "meaning": "Telugu",
+   "text": "తెలుగు",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Gujarati",
+   "language": "Gujarati",
+   "meaning": "December",
+   "text": "ડિસેમ્બર",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Gurmukhi",
+   "language": "Punjabi",
+   "meaning": "April",
+   "text": "ਅਪ੍ਰੈਲ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Malayalam",
+   "language": "Malayalam",
+   "meaning": "March",
+   "text": "മാർച്ച്",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Kannada",
+   "language": "Kannada",
+   "meaning": "Kannada",
+   "text": "ಕನ್ನಡ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Sinhala",
+   "language": "Sinhala",
+   "meaning": "March",
+   "text": "මැදින්",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Thai",
+   "language": "Thai",
+   "meaning": "Japan",
+   "text": "ญี่ปุ่น",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Lao",
+   "language": "Lao",
+   "meaning": "Japan",
+   "text": "ຍີ່ປຸ່ນ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Khmer",
+   "language": "Khmer",
+   "meaning": "Khmer",
+   "text": "ខ្មែរ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Myanmar",
+   "language": "Burmese",
+   "meaning": "Burmese",
+   "text": "မြန်မာ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Arabic",
+   "language": "Arabic",
+   "meaning": "Arabic",
+   "text": "العربية",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Nastaliq",
+   "language": "Urdu",
+   "meaning": "Urdu",
+   "text": "اردو",
+   "verdicts": {
+    "fpdf2": "Broken: nothing is drawn",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken: nothing is drawn",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Persian",
+   "language": "Persian",
+   "meaning": "Persian",
+   "text": "فارسی",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Hebrew",
+   "language": "Hebrew",
+   "meaning": "March",
+   "text": "מרץ",
+   "verdicts": {
+    "fpdf2": "Broken",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Broken",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Japanese",
+   "language": "Japanese",
+   "meaning": "Japanese",
+   "text": "日本語",
+   "verdicts": {
+    "fpdf2": "Right",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Right",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Chinese",
+   "language": "Chinese",
+   "meaning": "Chinese",
+   "text": "中文",
+   "verdicts": {
+    "fpdf2": "Right",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Right",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  },
+  {
+   "script": "Korean",
+   "language": "Korean",
+   "meaning": "Korean",
+   "text": "한국어",
+   "verdicts": {
+    "fpdf2": "Right",
+    "fpdf2-shaped": "Right",
+    "reportlab": "Right",
+    "reportlab-shaped": "Right",
+    "matplotlib": "Right"
+   }
+  }
+ ]
+}

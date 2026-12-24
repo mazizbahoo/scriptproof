@@ -1,0 +1,44 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.13"]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - uses: actions/cache@v4
+        with:
+          path: tests/.cache/fonts
+          key: fonts-${{ hashFiles('tests/corpus/fonts.lock.json', 'tests/corpus/fonts.py') }}
+      - run: pip install -e ".[dev]"
+      - if: runner.os == 'Linux'  # for the recipes that need Node, Pango and FriBiDi
+        run: |
+          sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libfribidi0
+          cd tests/corpus/javascript && npm ci && npx playwright install --with-deps chromium
+          echo "NODE_PATH=$PWD/node_modules" >> "$GITHUB_ENV"
+      - run: ruff check .
+      - run: mypy src
+      - run: pytest -n auto
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv build
+      - run: uvx --from ./dist/*.whl scriptproof demo

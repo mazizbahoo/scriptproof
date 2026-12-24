@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScriptProof: find text your PDF drew wrong</title>
+<meta name="description" content="ScriptProof checks what a PDF or chart really draws in Hindi, Arabic, Thai, Urdu and other scripts, and says how to fix it.">
+<meta property="og:title" content="Your PDF broke Hindi, Arabic, Bangla and Urdu, and your tests say it's fine.">
+<meta property="og:description" content="ScriptProof looks at what was drawn.">
+<meta property="og:image" content="{{home}}cards/four.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/words.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="./"><img src="icon.svg" alt="" width="28" height="28">ScriptProof</a>
+  <nav><a href="#scripts">Scripts</a><a href="#agents">For agents</a><a href="{{repo}}">GitHub</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <h1>Your PDF broke <span id="language">Hindi</span>, and your tests say it’s fine.</h1>
+  <p class="lead">ScriptProof looks at what was drawn.</p>
+
+  <div class="sheet" id="sheet" style="{{hero_style}}">
+    <figure class="broken">
+      <div class="word"><img id="broken" src="{{hero_broken}}" alt="{{hero_broken_alt}}"></div>
+      <figcaption><strong>What the PDF shows</strong> fpdf2 as it comes. <span id="says">{{hero_says}}</span></figcaption>
+    </figure>
+    <figure class="right">
+      <div class="word"><img id="right" src="{{hero_right}}" alt="{{hero_right_alt}}"></div>
+      <figcaption><strong>What was typed</strong> The same code with <code>pdf.set_text_shaping(True)</code>.</figcaption>
+    </figure>
+  </div>
+
+  <div class="picker" role="group" aria-label="Show another language" hidden>{{picker}}</div>
+
+  <pre class="test" tabindex="0" aria-label="A test that reads the text back"><code>assert <bdi id="typed" lang="hi" class="w-devanagari">{{hero_text}}</bdi> in extract_text("broken.pdf")   <b id="passes">{{hero_test}}</b></code></pre>
+  <p id="why">{{hero_why}}</p>
+</section>
+
+<section class="try">
+  <h2>Try it on two sample files</h2>
+  <pre tabindex="0"><code>uvx scriptproof demo</code></pre>
+  <p>It makes a broken and a fixed PDF and checks both. Then check your own:</p>
+  <pre class="output" tabindex="0"><code>{{output}}</code></pre>
+</section>
+
+<section>
+  <h2>Reading the text back proves nothing</h2>
+  <p>{{text_sentence}} A PDF stores the letters twice: once as shapes to draw, once as text to copy. They can disagree, and most tests only read the second.</p>
+  <p>ScriptProof reads the shapes. It finds each one in the font, shapes the text again with HarfBuzz, as a browser does, and compares the two. It calls a file broken only when it can prove it. {{sentence}} <a href="{{repo}}/tree/main/bench">How that was measured</a></p>
+</section>
+
+<section id="scripts">
+  <h2>What each library does with each script</h2>
+  <p>Pictures of real PDFs, with the verdict of <code>scriptproof check</code>. The words are names of languages, months and Japan, taken from Unicode CLDR.</p>
+  <div class="matrix" tabindex="0" role="region" aria-label="Scripts and libraries">
+  <table>
+    <thead><tr><td></td>{{columns}}</tr></thead>
+    <tbody>
+{{rows}}
+    </tbody>
+  </table>
+  </div>
+  <p>Each verdict is for one word. Whole lines can go wrong in other ways: in Arabic, Urdu and Hebrew, ReportLab’s <code>shapeStr</code> turns the numbers around, so 1,250 becomes 052,1.</p>
+</section>
+
+<section class="trap">
+  <h2>The old Arabic fix now breaks matplotlib</h2>
+  <p>For years, people joined the letters with <code>arabic_reshaper</code> and turned them around with <code>get_display</code>. matplotlib 3.11 does both by itself, so the old code turns every word backwards.</p>
+  <div class="pair">
+    <figure class="broken"><div class="word"><img src="pictures/trap-broken.png" alt="The Arabic word for Arabic, backwards" style="{{trap_broken_style}}"></div>
+      <figcaption><code>get_display(reshape(text))</code></figcaption></figure>
+    <figure class="right"><div class="word"><img src="pictures/trap-right.png" alt="The Arabic word for Arabic, drawn right" style="{{trap_right_style}}"></div>
+      <figcaption><code>text</code></figcaption></figure>
+  </div>
+  <p><code>scriptproof run chart.py</code> runs your script and checks the text while matplotlib and Pillow draw it.</p>
+</section>
+
+<section id="agents">
+  <h2>For coding agents</h2>
+  <p>The Claude Code plugin has working code for fpdf2, ReportLab, matplotlib, Pillow, WeasyPrint, Chrome, PDFKit and pdf-lib. After each command it checks the PDFs that were just made and tells the agent what is broken and how to fix it.</p>
+  <pre tabindex="0"><code>uv tool install scriptproof
+claude plugin marketplace add mazizbahoo/scriptproof
+claude plugin install scriptproof@scriptproof</code></pre>
+</section>
+
+<section id="cards">
+  <h2>One picture for each script</h2>
+  <p>For a bug report, a slide or a post. Click to open the full size.</p>
+  <ul class="cards">
+{{cards}}
+  </ul>
+</section>
+
+<section>
+  <h2>What it can’t do</h2>
+  <ul class="plain">
+    <li>It checks how letters are drawn, not what they say. Someone who reads the language should still look at the result.</li>
+    <li>It needs the font the file was made with, unless the PDF holds all of it. Without the font it says “can’t check”, never “ok”.</li>
+    <li>It can’t check finished pictures or text stored as drawings (Type 3 fonts).</li>
+    <li>One short word can be a broken drawing of one word and a right drawing of another. Then it asks for the expected text.</li>
+    <li>Letters that a library left out leave no trace in the file. Give the expected text to find them.</li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>MIT licence. <a href="{{repo}}">Source and documentation</a></p>
+  <p>Set in Anek by Ek Type. The words use {{faces}}. All are under the SIL Open Font License.</p>
+</footer>
+<script type="application/json" id="words">{{words}}</script>
+<script src="site.js"></script>
+</body>
+</html>

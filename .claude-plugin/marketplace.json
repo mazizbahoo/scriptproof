@@ -1,0 +1,14 @@
+{
+  "name": "scriptproof",
+  "description": "ScriptProof: PDFs and charts whose text is drawn right in every script.",
+  "owner": {
+    "name": "Muhammad Aziz Bahoo"
+  },
+  "plugins": [
+    {
+      "name": "scriptproof",
+      "source": "./",
+      "description": "Working recipes for PDFs and charts in Hindi, Tamil, Thai, Arabic, Urdu and other scripts, and a check of every PDF the agent makes."
+    }
+  ]
+}
